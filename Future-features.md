@@ -3,3 +3,4 @@
 * As soon as a new DLSS .dll is available on TechPowerUp compared to the latest one already downloaded from there, a warning for an update should appear.
 * Once all games are correctly located and loaded into the app, it would be essential to have an alert if an older version of any DLSS .dll is installed for some games and needs to be updated to the latest one (downloaded from the app). This is important because game stores like PC Game Pass often replace the newer/swapped .dlls with the original/older ones after each update, so an alert that warns you of this change as soon as you open the app could be VERY useful.
 * Save default version and add reset button per game
+* If a user switches to another major version add a warning that this might result in crashes/undefined behaviour.
